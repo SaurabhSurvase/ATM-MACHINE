@@ -1,1 +1,188 @@
+# # ATM Program:
+# # Check balance
+# # Deposit
+# # Withdraw
+# # Exit
+
+
+import os
+balance = 0
+ch = 0
+while ch != 4:
+    print("1. Check Balance")
+    print("2. Deposit")
+    print("3. Withdraw")
+    print("4. Exit")
+    ch = int(input("Enter your choice: "))
+    os.system("CLS")
+
+    match ch:
+        case 1:
+            print("Your balance is", balance)
+        case 2:
+            amt = int(input("Enter amount to deposit: "))
+            balance = balance + amt 
+            print("You current balance is", balance)
+        case 3:
+            amt = int(input("Enter amount to withdraw: "))
+            balance = balance - amt 
+            print("You current balance is", balance)
+        case 4:
+            print("Exiting...")
+
+# while 5>1:
+#     print("Hello")
+
+# i = 1
+# while i <= 10:
+#     print("HELLO",i)
+#     i = i + 1
+
+"""
+OS MODULE:
+    - OS MODULE allows us to perform os related tasks
+    - to perform operations we make useof methods
+    - to use methods we must import module firs 
+        import os 
+
+- returns name of operating system
+import os 
+print(os.name)
+
+- MKDIR - Creates folder with specified name
+import os 
+os.mkdir("SOHAM")
+
+-RMDIR - Deletes folder
+import os 
+os.rmdir("SOHAM")
+
+- getcwd() - shows current working directory
+import os 
+print(os.getcwd())
+
+- os.chdir() - Changes current working directory
+import os 
+print(os.getcwd())
+os.chdir("ABC")
+print(os.getcwd())
+os.mkdir("HELLO")
+
+os.remove() - deletes file
+import os 
+os.remove("new.html")
+
+os.rename(oldName, newName) - Renames file 
+import os 
+os.rename("a.html", "INDEX.HTML")
+
+- os.system() - To run CMD commands
+import os
+os.system("color ac")
+"""
+
+# import os
+# os.system("color ac")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
